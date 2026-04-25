@@ -20,3 +20,4 @@ To get started, you need to have [Flutter](https://flutter.dev/docs/get-started/
 ## License
 
 This project is licensed under the [MIT License](https://github.com/rrdhoi/SocialMediaApp/blob/master/LICENSE).
+# Social-media
